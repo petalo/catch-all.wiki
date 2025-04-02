@@ -1,9 +1,11 @@
-Nuestros amigos de [Merlín Software](https://merlinsoftware.es/) no paran de crecer. Bruno y Martín —sus fundadores— están buscando una tercera pata que les ayude a **sostener y gestionar el día a día de una empresa que pronto rebasará la marca de los 50 empleados** y nos han pedido que les echemos una mano para para encontrarla.
+Nuestros amigos de [Merlin Software](https://merlinsoftware.es/) no paran de crecer. Bruno y Martín —sus fundadores— están buscando una tercera pata que les ayude a **sostener y gestionar el día a día de una empresa que pronto rebasará la marca de los 50 empleados** y nos han pedido que les echemos una mano para para encontrarla.
 
-Merlín es una consultora nacida en A Coruña que está especializada en:
+Merlin es una consultora nacida en A Coruña que está especializada en:
 * Construir **backends** que tengan que ir _fino mandarino_.
-* Internet of Things o **IoT**
+* ... y también algún **frontend** 
+* Adopción de IA 
 * Desarrollar soluciones de **VR/AR** (Realidad Virtual y Aumentada)
+* Gestionar por completo el ciclo de vida de proyectos tecnológicos (dirección de proyectos, QA, seguridad, desarollo)
 
 La empresa ha crecido «_con xeito y a modiño_» lo que les ha permitido crear una cultura y valores —basados en la transparencia, la colaboración y el compromiso irrevocable por la calidad— muy fuertes. Para seguir conservándolos buscan **un/a COO con «_C de verdad_»**, puesto que tendrá tanto responsabilidades como autonomía y recursos para asumirlas, que les ayude a conservar su absurdamente alto nivel de exigencia en el cuidado tanto del equipo como de sus clientes.
 
@@ -11,18 +13,18 @@ La empresa ha crecido «_con xeito y a modiño_» lo que les ha permitido crear 
 
 La idea es que **te hagas cargo de la parte más táctica de la empresa** (gestión a corto y medio plazo) para permitir que Bruno y Martín puedan centrarse un poco más en lo estratégico (planificación a largo plazo).
 
-* Participarás en el proceso de toma de decisiones junto con Bruno y Martín.
+* Participarás en el proceso de toma de decisiones a alto nivel.
 * Gestionarás el día a día de la empresa, incluyendo la carga de trabajo de distintos equipos y la entrega de proyectos.
 * Estarás a cargo de la estrategia de gestión de personas, incluyendo la contratación, fidelización y plan de carrera de distintos roles, incluyendo los ejecutivos. 
 * Definirás, supervisarás y controlarás los presupuestos de diferentes áreas, estableciendo objetivos de productividad, calidad y eficiencia.
 * Construirás alianzas estratégicas con diferentes actores —clientes, proveedores u empresas del sector— para encontrar posibles sinergías y vías de colaboración.
 * Liderarás e implementarás iniciativas y proyectos específicos (desde acciones de marketing a procesos regulatorios o de _compliance_).
 
-No se espera que hagas una labor comercial, pero sí que te asegures de que se cuida de forma exquisita a los clientes, fomentando relaciones duraderas que garanticen la sostenibilidad de los proyectos, identificando oportunidades de venta y la creación de valor.
+No se espera que hagas una labor comercial activa, pero sí que te asegures de que se cuida de forma exquisita a los clientes, fomentando relaciones duraderas que garanticen la sostenibilidad de los proyectos, identificando oportunidades de venta y la creación de valor.
 
 ### En un mes...
 
-Poco a poco te irás familiarizando con la cultura, metodología de desarrollo, procesos del equipo de Merlín y sus clientes. Posiblemente ya hayas descubierto alguna cosa que se podría mejorar :)
+Poco a poco te irás familiarizando con la cultura, metodología de desarrollo, procesos del equipo de Merlin y sus clientes. Posiblemente ya hayas descubierto alguna cosa que se podría mejorar :)
 
 ### En 3 meses...
 
@@ -30,7 +32,7 @@ Habrás adquirido la experiencia necesaria para poder proponer y hacer cambios e
 
 ### En 6 meses...
 
-Te moverás como pez en el agua en Merlín y sentirás que eres un miembro más del consejo de dirección. Habrás causado un impacto palpable en la estrategia y trabajo de la empresa.
+Te moverás como pez en el agua en Merlin y sentirás que eres un miembro más del consejo de dirección. Habrás causado un impacto palpable en la estrategia y trabajo de la empresa.
 
 ## Cómo lo harás
 
@@ -49,20 +51,21 @@ Con un equipo de casi 50 personas, pero con los que lidiarás todos los días so
 
 ## Cuando lo harás
 
-En Merlín no se controlan las horas sino los resultados.
+En Merlin no se controlan las horas sino los resultados.
 
 ## Dónde lo harás
 
 En donde quieras, desde tu casa o desde la oficina. 
 
-Eso sí, puede que puntualmente tengas que pasar por al oficina o visitar algún cliente. Siempre se intentará 
+Eso sí, puede que puntualmente tengas que pasar por la oficina o visitar algún cliente. 
 
 ## Qué piden
 
 Que tengas tanto capacidad de organización como de ejecución, encargándote desde la concepción hasta la finalización de distintas iniciativas con total autonomía.
 
 1. Que tengas experiencia trabajando en el sector tecnológico. No se espera que seas un hacker de nivel 32, pero si no conoces conceptos básicos de la industria del software, podrías tener problemas para comunicarte con el equipo o los clientes.
-2. Que tengas experiencia y capacidad de interlocución con clientes. Si has tenido experiencia llevando grandes cuentas, con equipo y presupuesto a tu cargo, mejor que mejor. Tu experiencia se aproximará muy mucho a lo que experimentarás en Merlín :)
+2. Que tengas experiencia y capacidad de interlocución con clientes. Si has tenido experiencia llevando grandes cuentas, con equipo y presupuesto a tu cargo, mejor que mejor. Tu experiencia se aproximará muy mucho a lo que experimentarás en Merlin :)
+3. Que seas una persona buena y honesta (no vale sólo parecerlo). Merlin es una empresa "People first".
 
 ## Qué ofrecen
 
