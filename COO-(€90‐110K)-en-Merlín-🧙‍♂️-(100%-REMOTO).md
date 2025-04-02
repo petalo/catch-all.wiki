@@ -22,15 +22,15 @@ La idea es que **te hagas cargo de la parte más táctica de la empresa** (gesti
 
 No se espera que hagas una labor comercial activa, pero sí que te asegures de que se cuida de forma exquisita a los clientes, fomentando relaciones duraderas que garanticen la sostenibilidad de los proyectos, identificando oportunidades de venta y la creación de valor.
 
-### En un mes...
+### 🙂 En un mes...
 
 Poco a poco te irás familiarizando con la cultura, metodología de desarrollo, procesos del equipo de Merlin y sus clientes. Posiblemente ya hayas descubierto alguna cosa que se podría mejorar :)
 
-### En 3 meses...
+### 😃 En 3 meses...
 
 Habrás adquirido la experiencia necesaria para poder proponer y hacer cambios en el equipo o en sus procesos. Habrás consolidado tu relación con los clientes y puede que incluso hayas descubierto alguna oportunidad comercial dentro de los mismos, a partir del conocimiento de sus necesidades y día a día.
 
-### En 6 meses...
+### 🤩 En 6 meses...
 
 Te moverás como pez en el agua en Merlin y sentirás que eres un miembro más del consejo de dirección. Habrás causado un impacto palpable en la estrategia y trabajo de la empresa.
 
@@ -49,6 +49,9 @@ Con un equipo de casi 50 personas, pero con los que lidiarás todos los días so
 
 * [Bruno López](https://www.linkedin.com/in/brunoloplag/) [CEO] Tecnicazo que espera que no se le note mucho cuando se tiene que disfrazar de gestor. Cree que el ramen no está mal, pero donde esté un buen churrasco, ni ramen ni Ramón. Dedica su tiempo libre a intentar ser el mejor padre posible.
 
+![image](https://github.com/user-attachments/assets/94e958c4-d230-4cab-a405-d978189ca8d0)
+
+
 ## Cuando lo harás
 
 En Merlin no se controlan las horas sino los resultados.
@@ -57,15 +60,17 @@ En Merlin no se controlan las horas sino los resultados.
 
 En donde quieras, desde tu casa o desde la oficina. 
 
-Eso sí, puede que puntualmente tengas que pasar por la oficina o visitar algún cliente. 
+Eso sí, puede que puntualmente tengas que pasar por la oficina o visitar algún cliente.
 
+![IMG_0564](https://github.com/user-attachments/assets/ca93b579-6c6d-47be-9870-a91d1f5084a6)
+ 
 ## Qué piden
 
 Que tengas tanto capacidad de organización como de ejecución, encargándote desde la concepción hasta la finalización de distintas iniciativas con total autonomía.
 
 1. Que tengas experiencia trabajando en el sector tecnológico. No se espera que seas un hacker de nivel 32, pero si no conoces conceptos básicos de la industria del software, podrías tener problemas para comunicarte con el equipo o los clientes.
 2. Que tengas experiencia y capacidad de interlocución con clientes. Si has tenido experiencia llevando grandes cuentas, con equipo y presupuesto a tu cargo, mejor que mejor. Tu experiencia se aproximará muy mucho a lo que experimentarás en Merlin :)
-3. Que seas una persona buena y honesta (no vale sólo parecerlo). Merlin es una empresa "People first".
+3. Que seas una persona buena y honesta (no vale sólo parecerlo). Merlin es una empresa "_People first_".
 
 ## Qué ofrecen
 
