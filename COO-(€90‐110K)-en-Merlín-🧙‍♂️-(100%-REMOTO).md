@@ -83,5 +83,3 @@ Que tengas tanto capacidad de organización como de ejecución, encargándote de
 ## Cómo participar en el proceso de selección
 
 Puedes [enviar un correo a Martín](mailto:martin.alvarez@merlinsoftware.es) directamente con tu CV y una mínima intro en la que explique por qué te interesa el puesto y por qué crees que eres la persona más adecuada para el mismo.
-@dbonillaf
-Comment
