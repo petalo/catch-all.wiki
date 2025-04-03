@@ -45,7 +45,7 @@ Más allá de eso... se espera que tú seas la que establezca los procesos neces
 
 Con un equipo de casi 50 personas, pero con los que lidiarás todos los días son:
 
-* [Martín Álvarez](https://www.linkedin.com/in/mart%C3%ADn-%C3%A1lvarez-castillo-41254650/?originalSubdomain=es) [CTO] Empresario por accidente, informático por formación y vocación. Le encanta el ramen y la ciencia-ficción para muy cafeteros.
+* [Martín Álvarez](https://www.linkedin.com/in/mart%C3%ADn-%C3%A1lvarez-castillo-41254650/?originalSubdomain=es) [CTO] Informático por vocación, amateur esport gamer desde hace más de 15 años y fanático del Sous Vide casero para lograr el chuletón perfecto. Practica tiro olímpico (25m Pistol) y mima mucho a sus gatos. Directo, optimista y poco convencional como empresario.
 
 * [Bruno López](https://www.linkedin.com/in/brunoloplag/) [CEO] Tecnicazo que espera que no se le note mucho cuando se tiene que disfrazar de gestor. Cree que el ramen no está mal, pero donde esté un buen churrasco, ni ramen ni Ramón. Dedica su tiempo libre a intentar ser el mejor padre posible.
 
@@ -78,8 +78,10 @@ Que tengas tanto capacidad de organización como de ejecución, encargándote de
 * 🕐 Tienen remoto y horario flexible. Nunca te van a pedir que vayas a la oficina habitualmente, pero si quieren poder hacer reuniones, eventos u onboardings en 3D 😉 ¡El equipo es muy importante y quieren cuidarlo!
 * 🏠 Oficinas refacheras en el centro de A Coruña. Si vives cerca, se han asegurado de que el ambiente sea lo suficientemente agradable como para que te apetezca ir cuando quieras. Y, si vives lejos, siempre podrás visitar al equipo.
 * 📖 Formación: ¡Siempre! 🤓 Tendrás presupuesto para crecer como profesional
-* 💻 Herramientas de trabajo a tu gusto. Tú eliges si prefieres Linux o MAC.
+* 💻 Herramientas de trabajo a tu gusto. Tú eliges si prefieres Linux o Mac.
 
 ## Cómo participar en el proceso de selección
 
 Puedes [enviar un correo a Martín](mailto:martin.alvarez@merlinsoftware.es) directamente con tu CV y una mínima intro en la que explique por qué te interesa el puesto y por qué crees que eres la persona más adecuada para el mismo.
+@dbonillaf
+Comment
